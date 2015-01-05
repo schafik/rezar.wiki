@@ -4,6 +4,7 @@
 **Step 1: Get URL**
 
 1) get the url for gregorian annual prayer times for your hometown from [islamic finder](http://islamicfinder.org/)
+  - *details* [on how to do this]()
 
 **Step 2: Customize Script**
 
