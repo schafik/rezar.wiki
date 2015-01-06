@@ -6,7 +6,7 @@
 this can be done in one of two ways:
 
 1. enter the following into the command line: 
-   `git clone git@github.com:schafik/rezar.git your-folder-name` 
+   - `git clone git@github.com:schafik/rezar.git your-folder-name` 
 
 2. download the zip file [here](https://github.com/schafik/rezar/archive/master.zip)
 
