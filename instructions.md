@@ -1,6 +1,16 @@
 
 ##5 steps
 
+**prereqs**
+  - if you don't have R installed on your machine:
+    - go [here](http://cran.rstudio.com/) to install basic R
+    - go [here](http://www.rstudio.com/products/rstudio/download/) to install Rstudio (highly recommended) 
+  - be sure the following libraries are installed: 
+    - library(dplyr)
+    - library(XML)
+    - library(stringr)
+    - library(testthat)
+
 **Step 1: Clone this Repository to your machine**
 
 this can be done in one of two ways:
