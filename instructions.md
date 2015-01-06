@@ -6,9 +6,9 @@
 this can be done in one of two ways:
 
 1) enter the following into the command line: 
-   - git clone git@github.com:whatever folder-name 
+   - git clone git@github.com:whatever https://github.com/schafik/rezar.git folder-name 
 
-2) download 
+2) email salahchafik@gmail.com for a zip file you can download. 
 
 **Step 2: Get URL**
 
