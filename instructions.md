@@ -6,14 +6,14 @@
 this can be done in one of two ways:
 
 1. enter the following into the command line: 
-   - git clone git@github.com:schafik/rezar.git your-folder-name 
+   `git clone git@github.com:schafik/rezar.git your-folder-name` 
 
 2. download the zip file [here](https://github.com/schafik/rezar/archive/master.zip)
 
 **Step 2: Get URL**
 
 get the url for gregorian annual prayer times for your hometown from [islamic finder](http://islamicfinder.org/)
-  - *details* [on how to do this](https://github.com/schafik/rezar/wiki/step-1-details)
+  - *details* [on how to do this](https://github.com/schafik/rezar/wiki/step-2-details)
 
 **Step 3: Customize Script**
 
