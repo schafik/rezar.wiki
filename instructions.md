@@ -5,10 +5,11 @@
 
 this can be done in one of two ways:
 
-1) enter the following into the command line: 
-   - git clone git@github.com:whatever https://github.com/schafik/rezar.git folder-name 
+* option a 
+*  enter the following into the command line: 
+   - git clone git@github.com:schafik/rezar.git your-folder-name 
 
-2) email salahchafik@gmail.com for a zip file you can download. 
+2) download the zip file [here](https://github.com/schafik/rezar/archive/master.zip)
 
 **Step 2: Get URL**
 
